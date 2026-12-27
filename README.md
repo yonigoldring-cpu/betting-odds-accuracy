@@ -35,3 +35,5 @@ but it could easily have been luck.
 
 ## Next
 Try other leagues, and other ways of removing the margin.
+
+![Predicted vs actual](chart.png)
